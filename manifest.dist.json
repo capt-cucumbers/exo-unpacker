@@ -1,0 +1,127 @@
+{
+  "example_game_id": {
+    "global_id": "3b72a301-65e8-4525-a787-9a44c3fa0d0d",
+    "platform_id": "ms-dos",
+    "platform_name": "MS-DOS",
+    "source_id": "exodos",
+    "source_name": "eXoDOS",
+    "game_id": "example_game_id",
+    "game_name": "Example Game",
+    "game_folder": "ExGame",
+    "game_dir": "C:\\eXo\\Games\\PC\\MS-DOS\\eXoDOS\\Example Game (1995)",
+    "game_version": "",
+    "application_path": "C:\\eXo\\Games\\PC\\MS-DOS\\eXoDOS\\Example Game (1995)\\!launch.bat",
+    "application_arguments": "",
+    "config_app_path": "C:\\eXo\\Games\\PC\\MS-DOS\\eXoDOS\\Example Game (1995)\\!config.bat",
+    "config_app_arguments": "",
+    "is_installed": false,
+    "is_favorite": false,
+    "is_broken": false,
+    "is_portable": false,
+    "is_hidden": false,
+    "use_dosbox": false,
+    "dosbox_config_path": "",
+    "dosbox_version_path": "",
+    "install_size_bytes": 1073741824,
+    "status": "extracted",
+    "progress": "",
+    "metadata_source": "exodos",
+    "metadata_id": "example_game_id",
+    "media_source": "exodos",
+    "media_id": "example_game_id",
+    "metadata": {
+      "platform_id": "ms-dos",
+      "platform_name": "MS-DOS",
+      "source_id": "exodos",
+      "source_name": "eXoDOS",
+      "game_id": "example_game_id",
+      "metadata_dir": "C:\\eXo\\Metadata\\PC\\MS-DOS\\eXoDOS\\Example Game (1995)",
+      "metadata_source": "exodos",
+      "metadata_id": "example_game_id",
+      "title": "Example Game",
+      "release_date": "1995-01-01T00:00:00",
+      "release_type": "",
+      "developers": [
+        "Developer Name"
+      ],
+      "publishers": [
+        "Publisher Name"
+      ],
+      "regions": [
+        "Worldwide"
+      ],
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "play_modes": [
+        "Single-player"
+      ],
+      "features": [],
+      "tags": [],
+      "series": [],
+      "age_ratings": [],
+      "max_players": 1,
+      "critic_score": null,
+      "community_score": null,
+      "video_url": "",
+      "links": {},
+      "description": "An example game description.",
+      "field_sources": {
+        "title": "exodos",
+        "release_date": "exodos",
+        "release_type": "",
+        "developers": "exodos",
+        "publishers": "exodos",
+        "regions": "exodos",
+        "genres": "exodos",
+        "play_modes": "exodos",
+        "features": "",
+        "tags": "",
+        "series": "",
+        "age_ratings": "",
+        "max_players": "exodos",
+        "critic_score": "",
+        "community_score": "",
+        "video_url": "",
+        "links": "",
+        "description": "exodos"
+      },
+      "added_at": "2026-07-06T00:00:00",
+      "updated_at": "2026-07-06T00:00:00"
+    },
+    "media": {
+      "platform_id": "ms-dos",
+      "platform_name": "MS-DOS",
+      "source_id": "exodos",
+      "source_name": "eXoDOS",
+      "game_id": "example_game_id",
+      "media_dir": "C:\\eXo\\Media\\PC\\MS-DOS\\eXoDOS\\Example Game (1995)",
+      "media_source": "exodos",
+      "media_id": "example_game_id",
+      "image_paths": {
+        "cover": "./Images/processed/cover.jpg",
+        "screenshot": "./Images/processed/screenshot.jpg"
+      },
+      "video_paths": {},
+      "manual_path": "",
+      "music_path": "",
+      "asset_sources": {
+        "image_paths": {
+          "cover": "exodos",
+          "screenshot": "exodos"
+        },
+        "video_paths": {},
+        "manual_path": "",
+        "music_path": ""
+      },
+      "added_at": "2026-07-06T00:00:00",
+      "updated_at": "2026-07-06T00:00:00"
+    },
+    "addl_apps": [],
+    "custom_fields": [],
+    "extras": {},
+    "added_at": "2026-07-06T00:00:00",
+    "updated_at": "2026-07-06T00:00:00"
+  }
+}
